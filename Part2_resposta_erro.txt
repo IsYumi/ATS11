@@ -1,0 +1,10 @@
+Parte 2 - Questão 5
+
+O Diagnóstico: Clique na execução que falhou. Vá até o passo “Rodar Testes” e expanda o terminal.
+Responda (anote para discussão na aula):
+
+• Qual foi a mensagem exata de erro que o Pytest imprimiu?
+A mensagem do erro que o Pytest imprimiu foi "AssertionError: assert {'resultado': 2} == {'resultado': 8}"
+
+• O que ele esperava receber e o que ele recebeu de fato?
+Ele esperava receber "{'resultado': 8}"
